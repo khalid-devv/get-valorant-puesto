@@ -163,6 +163,6 @@ nada" cuando en realidad nunca reinició.
 
 ---
 
-*Valorant · Actualizado 2026-12-14 · Compartido bajo licencia MIT*
+*Valorant · Actualizado 2026-12-15 · Compartido bajo licencia MIT*
 
-<!-- updated 2026-12-14 -->
+<!-- updated 2026-12-15 -->
