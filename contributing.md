@@ -163,4 +163,4 @@ nada" cuando en realidad nunca reinició.
 
 ---
 
-*Valorant · Actualizado 2027-01-01 · Compartido bajo licencia MIT*
+*Valorant · Actualizado 2027-01-02 · Compartido bajo licencia MIT*
